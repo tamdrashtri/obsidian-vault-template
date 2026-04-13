@@ -1,0 +1,11 @@
+flowchart TB
+    A["Decide exactly who this is for"] --> B["Approve the page and form"]
+    B --> C["Make sure only good leads count"]
+    C --> D["Test tracking and handoff"]
+    D --> E["Build the campaign in Ads Manager"]
+    E --> F["QA everything once"]
+    F --> G["Launch"]
+
+    X["Current blockers<br/>(IG connection, page sign-off, credits, account issues)"] -.-> B
+    X -.-> D
+    X -.-> E

@@ -1,0 +1,14 @@
+flowchart TD
+    A["Someone clicks an ad"] --> B["They read the page"]
+    B --> C["They start the application"]
+    C --> D{"Are they a real fit for this location?"}
+
+    D -->|Yes| E["Count this as success<br/>(Lead event)"]
+    D -->|Yes| F["Mark as a good lead<br/>(qualified_application)"]
+    D -->|No| G["Do not train the ads on this<br/>(no main Lead event)"]
+    D -->|No| H["Keep it for review only<br/>(unqualified or future chapter)"]
+
+    E --> I["Meta learns what a good lead looks like"]
+    F --> J["The team can follow up fast"]
+    G --> K["Reporting stays honest"]
+    H --> K
